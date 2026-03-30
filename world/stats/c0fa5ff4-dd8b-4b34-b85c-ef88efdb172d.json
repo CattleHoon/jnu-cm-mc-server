@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 392,
+      "minecraft:walk_one_cm": 1542,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 240,
+      "minecraft:play_time": 575,
+      "minecraft:damage_dealt": 6,
+      "minecraft:jump": 10,
+      "minecraft:time_since_death": 367,
+      "minecraft:sprint_one_cm": 2413,
+      "minecraft:fall_one_cm": 3575,
+      "minecraft:total_world_time": 575,
+      "minecraft:fly_one_cm": 2057,
+      "minecraft:climb_one_cm": 237,
+      "minecraft:deaths": 1
+    },
+    "minecraft:mined": {
+      "minecraft:mangrove_leaves": 2
+    }
+  },
+  "DataVersion": 4671
+}

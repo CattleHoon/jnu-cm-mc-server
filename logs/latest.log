@@ -1,0 +1,331 @@
+[18:08:06] [ServerMain/INFO]: [bootstrap] Running Java 26 (Java HotSpot(TM) 64-Bit Server VM 26+35-2893; Oracle Corporation null) on Windows 10 10.0 (amd64)
+[18:08:06] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-127-main@bd74bf6 (2026-03-10T02:55:23Z) for Minecraft 1.21.11
+[18:08:07] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[18:08:07] [ServerMain/INFO]: [PluginInitializerManager] Initialized 4 plugins
+[18:08:07] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+ - Minepacks (2.5.5-T20260104173759)
+[18:08:07] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (3):
+ - MobsManager (5.6.0), ServerEssentials (2.3.7), TreeFeller (1.30.0)
+[18:08:11] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[18:08:13] [ServerMain/INFO]: Loaded 1470 recipes
+[18:08:13] [ServerMain/INFO]: Loaded 1584 advancements
+[18:08:13] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[18:08:13] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 260.5ms
+[18:08:14] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[18:08:14] [Server thread/INFO]: Loading properties
+[18:08:14] [Server thread/INFO]: This server is running Paper version 1.21.11-127-main@bd74bf6 (2026-03-10T02:55:23Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[18:08:14] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[18:08:14] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:08:14] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:08:15] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[18:08:15] [Server thread/INFO]: Default game type: SURVIVAL
+[18:08:15] [Server thread/INFO]: Generating keypair
+[18:08:15] [Server thread/INFO]: Starting Minecraft server on *:25565
+[18:08:15] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[18:08:15] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[18:08:15] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins\.paper-remapped\ServerEssentials-Bukkit.jar' in 'plugins\.paper-remapped'
+org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins: [Vault]. Please download and install these plugins to run 'ServerEssentials'.
+	at io.papermc.paper.plugin.entrypoint.strategy.modern.ModernPluginLoadingStrategy.loadProviders(ModernPluginLoadingStrategy.java:82) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at io.papermc.paper.plugin.storage.SimpleProviderStorage.enter(SimpleProviderStorage.java:38) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at io.papermc.paper.plugin.entrypoint.LaunchEntryPointHandler.enter(LaunchEntryPointHandler.java:39) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at org.bukkit.craftbukkit.CraftServer.loadPlugins(CraftServer.java:555) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:320) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1253) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at java.base/java.lang.Thread.run(Thread.java:1516) ~[?:?]
+[18:08:15] [Server thread/INFO]: [Minepacks] PCGF-PluginLib not installed. Switching to standalone mode!
+[18:08:15] [Server thread/INFO]: [TreeFeller] Loading server plugin TreeFeller v1.30.0
+[18:08:15] [Server thread/INFO]: [MobsManager] Loading server plugin MobsManager v5.6.0
+[18:08:15] [Server thread/INFO]: [Minepacks] Loading server plugin Minepacks v2.5.5-T20260104173759
+[18:08:15] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[18:08:15] [Server thread/INFO]: Preparing level "world"
+[18:08:15] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[18:08:15] [Server thread/INFO]: Preparing spawn area: 100%
+[18:08:15] [Server thread/INFO]: Prepared spawn area in 3 ms
+[18:08:15] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[18:08:15] [Server thread/INFO]: Prepared spawn area in 1 ms
+[18:08:15] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[18:08:15] [Server thread/INFO]: Prepared spawn area in 2 ms
+[18:08:15] [Server thread/INFO]: Done preparing level "world" (0.434s)
+[18:08:15] [Server thread/INFO]: [TreeFeller] Enabling TreeFeller v1.30.0
+[18:08:15] [Server thread/INFO]: [TreeFeller] TreeFeller has been enabled! (Version 1.30.0) by ThizThizzyDizzy
+[18:08:16] [Server thread/INFO]: [TreeFeller] Server version: 1.21.11-R0.1-SNAPSHOT
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded global values:
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Startup Logs: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Default Enabled: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Scan Distance: 256
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Detect Range: 6
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Break Range: 6
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Required Logs: 4
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Required Leaves: 10
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Logs: 250
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Height: 5
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Allow Partial: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Allow Partial Tool: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Player Leaves: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Diagonal Leaves: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Ignore Leaf Data: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Require Cross Section: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Force Distance Check: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Decorations: [snow, vines, cocoa, weeping vines, moss, pale moss carpet, pale hanging moss]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Horizontal Trunk Pillar Length: 6
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Min Vertical Log Ratio: 0.5
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Cutting Animation: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Anim Delay: 1
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Replant Saplings: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Use Tree Saplings: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Use Inventory Saplings: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Spawn Saplings: 0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling Timeout: 50
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Grass: [DIRT, GRASS_BLOCK, PODZOL]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Root Distance: 6
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Log Behavior: BREAK
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Behavior: BREAK
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Fall Hurt Amount: 2.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Fall Hurt Max: 40
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Directional Fall Behavior: RANDOM
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Overridables: [TALL_SEAGRASS, SEAGRASS, TALL_GRASS, FERN, WATER, LARGE_FERN, CAVE_AIR, AIR]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Lock Fall Cardinal: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Directional Fall Velocity: 0.35
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Vertical Fall Velocity: 0.05
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Explosive Fall Velocity: 0.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Random Fall Velocity: 0.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Fall Delay: 0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Respect Unbreaking: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Respect Unbreakable: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Damage Mult: 1.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Stacked Tools: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Fortune: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Silk Touch: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Log Fortune: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Log Silk Touch: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leave Stump: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Rotate Logs: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Drop Conversions: {WARPED_HYPHAE=WARPED_STEM, MANGROVE_WOOD=MANGROVE_LOG, BIRCH_WOOD=BIRCH_LOG, PALE_OAK_WOOD=PALE_OAK_LOG, DARK_OAK_WOOD=DARK_OAK_LOG, JUNGLE_WOOD=JUNGLE_LOG, OAK_WOOD=OAK_LOG, ACACIA_WOOD=ACACIA_LOG, CHERRY_WOOD=CHERRY_LOG, SPRUCE_WOOD=SPRUCE_LOG, CRIMSON_HYPHAE=CRIMSON_STEM}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Block Conversions: {MUDDY_MANGROVE_ROOTS=MUD}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Drop Chance: 1.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Log Drop Chance: 1.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Effects: []
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Consumed Food Base: 0.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Consumed Food Logs: 0.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Consumed Food Leaves: 0.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Consumed Health Base: 0.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Consumed Health Logs: 0.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Consumed Health Leaves: 0.0
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Prevent Breakage: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Enable Adventure: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Enable Survival: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Enable Creative: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - With Sneak: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Without Sneak: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - World Blacklist: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Biome Blacklist: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Cascade: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Parallel Cascade Limit: 1
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Cascade Check Limit: 64
+[18:08:16] [Server thread/INFO]: [TreeFeller] - MMOCore Trunk XP: {woodcutting=1.0}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - MMOCore Leaves XP: {woodcutting=0.0}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - MMOCore Tree XP: {woodcutting=0.0}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - MMOCore Emulate Regen: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility MMOCore: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility Jobs: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - MCMMO Double Drops: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility mcMMO: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility mcMMO Classic: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility CoreProtect: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility WorldGuard: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility GriefPrevention: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility Towny: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - OreRegenerator Regen Delay: 1200
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility OreRegenerator: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility Drop2Inventory: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - EcoSkills Trunk XP: {Woodcutting=1.0}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - EcoSkills Leaves XP: {woodcutting=0.0}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - EcoSkills Tree XP: {woodcutting=0.0}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility EcoSkills: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - EcoJobs Apply Multipliers: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility EcoJobs: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility LogBlock Legacy: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility LogBlock: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility Lands: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility PlaceholderAPI: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility SaberFactions: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - AureliumSkills Trunk XP: {foraging=1.0}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - AureliumSkills Leaves XP: {foraging=0.0}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - AureliumSkills Apply Modifiers: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility AureliumSkills: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - AuraSkills Trunk XP: {auraskills/foraging=1.0}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - AuraSkills Leaves XP: {auraskills/foraging=0.0}
+[18:08:16] [Server thread/INFO]: [TreeFeller] - AuraSkills Apply Modifiers: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility AuraSkills: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility BlockRegen: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility blockregen-v3.25+: false
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility Prism 2: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility Prism 3: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility Prism 4: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility AuroraCollections: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Compatibility Quests: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: OAK_LOG, OAK_WOOD
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: OAK_LEAVES
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [OAK_SAPLING]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 1
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: BIRCH_LOG, BIRCH_WOOD
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: BIRCH_LEAVES
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [BIRCH_SAPLING]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 1
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: SPRUCE_LOG, SPRUCE_WOOD
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: SPRUCE_LEAVES
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [SPRUCE_SAPLING]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 4
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: JUNGLE_LOG, JUNGLE_WOOD
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: JUNGLE_LEAVES
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [JUNGLE_SAPLING]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 4
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: DARK_OAK_LOG, DARK_OAK_WOOD
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: DARK_OAK_LEAVES
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [DARK_OAK_SAPLING]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 4
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: ACACIA_LOG, ACACIA_WOOD
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: ACACIA_LEAVES
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [ACACIA_SAPLING]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 1
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: OAK_LOG, OAK_WOOD
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: AZALEA_LEAVES, FLOWERING_AZALEA_LEAVES
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Diagonal Leaves: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [AZALEA, FLOWERING_AZALEA]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 1
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: MANGROVE_LOG, MANGROVE_WOOD
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: MANGROVE_ROOTS, MANGROVE_LEAVES
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Detect Range: 16
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Break Range: 16
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Required Logs: 3
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Diagonal Leaves: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Horizontal Trunk Pillar Length: 16
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Trunks: 16
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [MANGROVE_PROPAGULE]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 1
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Roots: [MANGROVE_ROOTS]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Root Distance: 16
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: CHERRY_LOG, CHERRY_WOOD
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: CHERRY_LEAVES
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [CHERRY_SAPLING]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 1
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: PALE_OAK_LOG, PALE_OAK_WOOD
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: PALE_OAK_LEAVES
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [PALE_OAK_SAPLING]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 4
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: CRIMSON_STEM, CRIMSON_HYPHAE
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: NETHER_WART_BLOCK, SHROOMLIGHT
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Detect Range: 8
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Break Range: 8
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Diagonal Leaves: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [CRIMSON_FUNGUS]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 1
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Grass: [CRIMSON_NYLIUM]
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded Tree!
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Trunk: WARPED_STEM, WARPED_HYPHAE
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaves: WARPED_WART_BLOCK, SHROOMLIGHT
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Detect Range: 8
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Leaf Break Range: 8
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Diagonal Leaves: true
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Sapling: [WARPED_FUNGUS]
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Max Saplings: 1
+[18:08:16] [Server thread/INFO]: [TreeFeller] - Grass: [WARPED_NYLIUM]
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded tool: WOODEN_AXE
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded tool: STONE_AXE
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded tool: COPPER_AXE
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded tool: IRON_AXE
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded tool: GOLDEN_AXE
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded tool: DIAMOND_AXE
+[18:08:16] [Server thread/INFO]: [TreeFeller] Loaded tool: NETHERITE_AXE
+[18:08:16] [Server thread/INFO]: [MobsManager] Enabling MobsManager v5.6.0
+[18:08:16] [Server thread/INFO]: [Minepacks] Enabling Minepacks v2.5.5-T20260104173759
+[18:08:16] [Server thread/INFO]: [Minepacks] Starting Minepacks in standalone mode!
+[18:08:16] [Server thread/INFO]: [Minepacks] Config file successfully loaded.
+[18:08:16] [Server thread/WARN]: [Minepacks] Paper support is experimental! Use at your own risk!
+[18:08:16] [Server thread/WARN]: [Minepacks] No guarantee for data integrity! Backup constantly!
+[18:08:16] [Server thread/INFO]: [Minepacks] Language file successfully loaded. Language: english  Author: GeorgH93
+[18:08:16] [Server thread/INFO]: [Minepacks] Minepacks-Connection-Pool - Starting...
+[18:08:16] [Server thread/INFO]: [Minepacks] Minepacks-Connection-Pool - Start completed.
+[18:08:16] [Server thread/INFO]: [Minepacks] Item name language file successfully loaded. Language: english  Author: GeorgH93
+[18:08:16] [Server thread/INFO]: [Minepacks] Loading item translations ...
+[18:08:16] [Server thread/INFO]: [Minepacks] Finished loading item translations for 826 items.
+[18:08:16] [Server thread/INFO]: [Minepacks]  Minepacks has been enabled!  :) 
+[18:08:17] [Server thread/INFO]: [spark] Starting background profiler...
+[18:08:17] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows10/amd64), so the built-in Java engine will be used instead.
+[18:08:17] [Server thread/INFO]: Running delayed init tasks
+[18:08:17] [Server thread/INFO]: Done (11.377s)! For help, type "help"
+[18:11:14] [User Authenticator #0/INFO]: UUID of player m2ntchoco is 20b1911f-92c0-440a-af88-a4fd85c8d316
+[18:11:16] [Server thread/INFO]: m2ntchoco joined the game
+[18:11:16] [Server thread/INFO]: m2ntchoco[/218.157.40.229:60864] logged in with entity id 111 at ([world]137.5, 78.0, -142.5)
+[18:12:20] [Server thread/INFO]: Unknown or incomplete command. See below for error
+원표야<--[HERE]
+[18:13:27] [Server thread/INFO]: m2ntchoco has made the advancement [Stone Age]
+[18:13:58] [Server thread/INFO]: m2ntchoco was killed
+[18:13:58] [Server thread/INFO]: Killed m2ntchoco
+[18:15:16] [Server thread/INFO]: m2ntchoco was killed
+[18:15:16] [Server thread/INFO]: Killed m2ntchoco
+[18:16:46] [Server thread/INFO]: Unknown or incomplete command. See below for error
+원표야<--[HERE]
+[18:16:48] [Server thread/INFO]: m2ntchoco was killed
+[18:16:48] [Server thread/INFO]: Killed m2ntchoco
+[18:17:12] [Server thread/INFO]: [Not Secure] [Server] 원표야 어쩌라고
+[18:17:46] [Server thread/INFO]: [Not Secure] [Server] 싫은데
+[18:17:56] [Server thread/INFO]: [Not Secure] [Server] 너가 원하는거 해주기 싫어
+[18:22:34] [Server thread/INFO]: m2ntchoco has made the advancement [Monster Hunter]
+[18:24:07] [Server thread/INFO]: m2ntchoco has made the advancement [Getting an Upgrade]
+[18:24:42] [Server thread/INFO]: [Not Secure] [Server] 배원표 병신
+[18:24:44] [Server thread/INFO]: Stopping the server
+[18:24:45] [Server thread/INFO]: Stopping server
+[18:24:45] [Server thread/INFO]: [Minepacks] Disabling Minepacks v2.5.5-T20260104173759
+[18:24:46] [Server thread/INFO]: [Minepacks] Minepacks-Connection-Pool - Shutdown initiated...
+[18:24:46] [Server thread/INFO]: [Minepacks] Minepacks-Connection-Pool - Shutdown completed.
+[18:24:46] [Server thread/INFO]: [Minepacks]  Minepacks has been disabled.  :( 
+[18:24:46] [Server thread/INFO]: [MobsManager] Disabling MobsManager v5.6.0
+[18:24:46] [Server thread/INFO]: [MobsManager] is disabled !
+[18:24:46] [Server thread/INFO]: [TreeFeller] Disabling TreeFeller v1.30.0
+[18:24:46] [Server thread/INFO]: [TreeFeller] TreeFeller has been disabled! (Version 1.30.0) by ThizThizzyDizzy
+[18:24:46] [Server thread/INFO]: Saving players
+[18:24:46] [Server thread/INFO]: m2ntchoco lost connection: Server closed
+[18:24:46] [Server thread/INFO]: m2ntchoco left the game
+[18:24:46] [Server thread/INFO]: Saving worlds
+[18:24:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Saved 802 block chunks, 272 entity chunks, 0 poi chunks in world 'world' in 0.31s
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[18:24:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.00s
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[18:24:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0.00s
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[18:24:46] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[18:24:46] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[18:24:46] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[18:24:46] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[18:24:46] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[18:24:46] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[18:24:46] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[18:24:46] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[18:24:46] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
